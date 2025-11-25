@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.8 e802775f">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2025-11-23T19:15:29Z"/>
+
+  <bounds minlat="-14.5486000" minlon="35.1772620" maxlat="-14.5459570" maxlon="35.1800730"/>
+
+  <node id="274316204" lat="-14.5476178" lon="35.1797539" version="1" timestamp="2008-06-28T20:21:00Z" changeset="325796" uid="32744" user="Thomas Wagner"/>
+  <node id="4244297975" lat="-14.5459413" lon="35.1786941" version="1" timestamp="2016-06-15T13:20:00Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297976" lat="-14.5460089" lon="35.1785553" version="1" timestamp="2016-06-15T13:20:00Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297977" lat="-14.5461700" lon="35.1788130" version="1" timestamp="2016-06-15T13:20:00Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297978" lat="-14.5462103" lon="35.1788427" version="1" timestamp="2016-06-15T13:20:00Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297979" lat="-14.5462191" lon="35.1787122" version="1" timestamp="2016-06-15T13:20:00Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297980" lat="-14.5462227" lon="35.1786664" version="1" timestamp="2016-06-15T13:20:00Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297981" lat="-14.5462894" lon="35.1791551" version="1" timestamp="2016-06-15T13:20:00Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297982" lat="-14.5463438" lon="35.1784176" version="1" timestamp="2016-06-15T13:20:00Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297983" lat="-14.5463474" lon="35.1787789" version="1" timestamp="2016-06-15T13:20:00Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297984" lat="-14.5463623" lon="35.1792723" version="1" timestamp="2016-06-15T13:20:00Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297985" lat="-14.5463636" lon="35.1788013" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244297988" lat="-14.5464301" lon="35.1782676" version="2" timestamp="2016-12-05T08:37:17Z" changeset="44176504" uid="4803512" user="kevin Prince"/>
+  <node id="4244298189" lat="-14.5464359" lon="35.1791524" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298190" lat="-14.5464426" lon="35.1791137" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298192" lat="-14.5464880" lon="35.1787277" version="2" timestamp="2016-12-06T04:54:55Z" changeset="44199094" uid="4803484" user="Stella Lee"/>
+  <node id="4244298193" lat="-14.5464871" lon="35.1784921" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298197" lat="-14.5465225" lon="35.1780820" version="2" timestamp="2016-12-05T08:37:18Z" changeset="44176504" uid="4803512" user="kevin Prince"/>
+  <node id="4244298199" lat="-14.5465555" lon="35.1783342" version="2" timestamp="2016-12-05T08:37:17Z" changeset="44176504" uid="4803512" user="kevin Prince"/>
+  <node id="4244298200" lat="-14.5465896" lon="35.1791094" version="2" timestamp="2016-12-06T04:54:55Z" changeset="44199094" uid="4803484" user="Stella Lee"/>
+  <node id="4244298202" lat="-14.5466294" lon="35.1794473" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298203" lat="-14.5466416" lon="35.1786840" version="2" timestamp="2016-12-06T04:54:55Z" changeset="44199094" uid="4803484" user="Stella Lee"/>
+  <node id="4244298204" lat="-14.5466450" lon="35.1795744" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298205" lat="-14.5466479" lon="35.1781486" version="2" timestamp="2016-12-05T08:37:18Z" changeset="44176504" uid="4803512" user="kevin Prince"/>
+  <node id="4244298206" lat="-14.5466703" lon="35.1796842" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298207" lat="-14.5467030" lon="35.1793274" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298208" lat="-14.5467136" lon="35.1786164" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298209" lat="-14.5467432" lon="35.1790658" version="2" timestamp="2016-12-06T04:54:55Z" changeset="44199094" uid="4803484" user="Stella Lee"/>
+  <node id="4244298210" lat="-14.5467318" lon="35.1776836" version="2" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="4244298211" lat="-14.5467586" lon="35.1788860" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298212" lat="-14.5467681" lon="35.1794807" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298213" lat="-14.5467819" lon="35.1795408" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298214" lat="-14.5467848" lon="35.1779205" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298215" lat="-14.5468203" lon="35.1779931" version="2" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4244298216" lat="-14.5468042" lon="35.1790469" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298217" lat="-14.5468584" lon="35.1781374" version="2" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4244298218" lat="-14.5468426" lon="35.1787241" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298219" lat="-14.5469248" lon="35.1783465" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298220" lat="-14.5470065" lon="35.1782543" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298221" lat="-14.5470538" lon="35.1784542" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298222" lat="-14.5470570" lon="35.1784407" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298223" lat="-14.5471016" lon="35.1787822" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298224" lat="-14.5471026" lon="35.1793986" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298225" lat="-14.5473667" lon="35.1778392" version="2" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4244298226" lat="-14.5471697" lon="35.1776595" version="2" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="4244298227" lat="-14.5471416" lon="35.1795685" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298228" lat="-14.5471472" lon="35.1789431" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298229" lat="-14.5474048" lon="35.1779835" version="2" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4244298230" lat="-14.5471634" lon="35.1790820" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298231" lat="-14.5472057" lon="35.1778199" version="2" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="4244298232" lat="-14.5472087" lon="35.1789328" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298233" lat="-14.5472317" lon="35.1793044" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298234" lat="-14.5472462" lon="35.1790548" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298235" lat="-14.5472804" lon="35.1781749" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298236" lat="-14.5473026" lon="35.1792811" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298237" lat="-14.5473310" lon="35.1783614" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298238" lat="-14.5473421" lon="35.1783789" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298239" lat="-14.5473625" lon="35.1794761" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298240" lat="-14.5473982" lon="35.1782174" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298241" lat="-14.5474147" lon="35.1777906" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298242" lat="-14.5474353" lon="35.1788585" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298243" lat="-14.5474768" lon="35.1789935" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298244" lat="-14.5474818" lon="35.1786675" version="2" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="4244298245" lat="-14.5475016" lon="35.1776512" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298246" lat="-14.5475214" lon="35.1792342" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298247" lat="-14.5475279" lon="35.1788394" version="2" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="4244298248" lat="-14.5475458" lon="35.1789708" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298249" lat="-14.5475743" lon="35.1794066" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298250" lat="-14.5476171" lon="35.1792028" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298251" lat="-14.5476483" lon="35.1784924" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298254" lat="-14.5477044" lon="35.1783308" version="1" timestamp="2016-06-15T13:20:01Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298256" lat="-14.5477260" lon="35.1779977" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298258" lat="-14.5477626" lon="35.1792101" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298261" lat="-14.5478046" lon="35.1793836" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298262" lat="-14.5478083" lon="35.1783618" version="2" timestamp="2016-12-06T08:43:24Z" changeset="44203105" uid="4803528" user="Eva Blue"/>
+  <node id="4244298263" lat="-14.5478129" lon="35.1778583" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298264" lat="-14.5478130" lon="35.1785727" version="2" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="4244298265" lat="-14.5478635" lon="35.1780926" version="2" timestamp="2016-12-02T06:32:06Z" changeset="44105787" uid="4803525" user="Shaun Austin"/>
+  <node id="4244298266" lat="-14.5478591" lon="35.1787446" version="2" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="4244298269" lat="-14.5479196" lon="35.1787497" version="2" timestamp="2016-12-06T08:43:24Z" changeset="44203105" uid="4803528" user="Eva Blue"/>
+  <node id="4244298270" lat="-14.5479458" lon="35.1779669" version="2" timestamp="2016-12-02T06:32:06Z" changeset="44105787" uid="4803525" user="Shaun Austin"/>
+  <node id="4244298272" lat="-14.5479773" lon="35.1783101" version="2" timestamp="2016-12-06T08:43:24Z" changeset="44203105" uid="4803528" user="Eva Blue"/>
+  <node id="4244298274" lat="-14.5480964" lon="35.1789367" version="2" timestamp="2016-12-06T06:14:12Z" changeset="44200212" uid="4803527" user="Kate Diaz"/>
+  <node id="4244298275" lat="-14.5480885" lon="35.1786980" version="2" timestamp="2016-12-06T08:43:24Z" changeset="44203105" uid="4803528" user="Eva Blue"/>
+  <node id="4244298276" lat="-14.5480935" lon="35.1791244" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298277" lat="-14.5481259" lon="35.1782760" version="2" timestamp="2016-12-02T06:32:06Z" changeset="44105787" uid="4803525" user="Shaun Austin"/>
+  <node id="4244298278" lat="-14.5481280" lon="35.1783063" version="2" timestamp="2016-12-05T04:35:44Z" changeset="44171898" uid="4803525" user="Shaun Austin"/>
+  <node id="4244298279" lat="-14.5481323" lon="35.1791866" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298280" lat="-14.5481355" lon="35.1792979" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298281" lat="-14.5481591" lon="35.1792912" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298282" lat="-14.5481911" lon="35.1781313" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298283" lat="-14.5482083" lon="35.1781502" version="2" timestamp="2016-12-02T06:32:06Z" changeset="44105787" uid="4803525" user="Shaun Austin"/>
+  <node id="4244298284" lat="-14.5482122" lon="35.1786191" version="2" timestamp="2016-12-05T04:35:44Z" changeset="44171898" uid="4803525" user="Shaun Austin"/>
+  <node id="4244298285" lat="-14.5482293" lon="35.1786493" version="2" timestamp="2016-12-06T06:14:12Z" changeset="44200212" uid="4803527" user="Kate Diaz"/>
+  <node id="4244298286" lat="-14.5482272" lon="35.1790013" version="2" timestamp="2016-12-06T06:14:12Z" changeset="44200212" uid="4803527" user="Kate Diaz"/>
+  <node id="4244298287" lat="-14.5482770" lon="35.1782635" version="2" timestamp="2016-12-05T04:35:44Z" changeset="44171898" uid="4803525" user="Shaun Austin"/>
+  <node id="4244298288" lat="-14.5482822" lon="35.1791456" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298389" lat="-14.5482878" lon="35.1790265" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298390" lat="-14.5483090" lon="35.1792501" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298391" lat="-14.5483126" lon="35.1782176" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298392" lat="-14.5483331" lon="35.1779178" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298393" lat="-14.5483601" lon="35.1787138" version="2" timestamp="2016-12-06T06:14:12Z" changeset="44200212" uid="4803527" user="Kate Diaz"/>
+  <node id="4244298394" lat="-14.5483520" lon="35.1788902" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298395" lat="-14.5483613" lon="35.1785763" version="2" timestamp="2016-12-05T04:35:44Z" changeset="44171898" uid="4803525" user="Shaun Austin"/>
+  <node id="4244298396" lat="-14.5484292" lon="35.1790976" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298397" lat="-14.5484546" lon="35.1780040" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298398" lat="-14.5484935" lon="35.1789613" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298399" lat="-14.5485350" lon="35.1795062" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298400" lat="-14.5485728" lon="35.1793932" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298401" lat="-14.5487470" lon="35.1795818" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244298404" lat="-14.5487847" lon="35.1794689" version="1" timestamp="2016-06-15T13:20:02Z" changeset="40038548" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244300251" lat="-14.5463879" lon="35.1795568" version="1" timestamp="2016-06-15T13:22:20Z" changeset="40038595" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244300252" lat="-14.5464337" lon="35.1779173" version="1" timestamp="2016-06-15T13:22:20Z" changeset="40038595" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244300253" lat="-14.5464580" lon="35.1778835" version="1" timestamp="2016-06-15T13:22:20Z" changeset="40038595" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244300254" lat="-14.5464599" lon="35.1779529" version="1" timestamp="2016-06-15T13:22:20Z" changeset="40038595" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244300255" lat="-14.5464649" lon="35.1778928" version="1" timestamp="2016-06-15T13:22:20Z" changeset="40038595" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244300256" lat="-14.5464925" lon="35.1794050" version="1" timestamp="2016-06-15T13:22:20Z" changeset="40038595" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244300257" lat="-14.5464997" lon="35.1778507" version="1" timestamp="2016-06-15T13:22:20Z" changeset="40038595" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244300258" lat="-14.5465043" lon="35.1796424" version="1" timestamp="2016-06-15T13:22:20Z" changeset="40038595" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244300259" lat="-14.5465328" lon="35.1778956" version="1" timestamp="2016-06-15T13:22:20Z" changeset="40038595" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244300260" lat="-14.5466090" lon="35.1794906" version="1" timestamp="2016-06-15T13:22:20Z" changeset="40038595" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307458" lat="-14.5464037" lon="35.1789599" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307459" lat="-14.5465282" lon="35.1789307" version="2" timestamp="2016-12-01T01:56:29Z" changeset="44074049" uid="4803525" user="Shaun Austin"/>
+  <node id="4244307461" lat="-14.5466157" lon="35.1786813" version="2" timestamp="2016-12-06T04:54:55Z" changeset="44199094" uid="4803484" user="Stella Lee"/>
+  <node id="4244307462" lat="-14.5466374" lon="35.1782701" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307463" lat="-14.5466467" lon="35.1785229" version="2" timestamp="2016-12-06T04:54:55Z" changeset="44199094" uid="4803484" user="Stella Lee"/>
+  <node id="4244307466" lat="-14.5467309" lon="35.1783280" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307467" lat="-14.5467940" lon="35.1791608" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307468" lat="-14.5468267" lon="35.1788373" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307469" lat="-14.5468757" lon="35.1781760" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307470" lat="-14.5468874" lon="35.1792332" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307472" lat="-14.5469902" lon="35.1793176" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307473" lat="-14.5471140" lon="35.1793563" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307475" lat="-14.5471538" lon="35.1787408" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307476" lat="-14.5473006" lon="35.1780368" version="2" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4244307477" lat="-14.5471996" lon="35.1783994" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307478" lat="-14.5472168" lon="35.1787239" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307479" lat="-14.5472215" lon="35.1786756" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307480" lat="-14.5472285" lon="35.1793611" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307481" lat="-14.5472402" lon="35.1787746" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307482" lat="-14.5472425" lon="35.1785791" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307483" lat="-14.5472566" lon="35.1786491" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307484" lat="-14.5473009" lon="35.1787818" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307485" lat="-14.5473056" lon="35.1786466" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307486" lat="-14.5474235" lon="35.1780459" version="2" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4244307487" lat="-14.5473430" lon="35.1787408" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244307488" lat="-14.5473570" lon="35.1786925" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310016" lat="-14.5443782" lon="35.1798004" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310018" lat="-14.5444016" lon="35.1797907" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310019" lat="-14.5444518" lon="35.1797847" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310022" lat="-14.5445079" lon="35.1797762" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310023" lat="-14.5445581" lon="35.1797835" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310024" lat="-14.5446224" lon="35.1798040" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310027" lat="-14.5447292" lon="35.1797695" version="2" timestamp="2025-08-19T15:09:50Z" changeset="170676275" uid="8285929" user="JohnW11"/>
+  <node id="4244310028" lat="-14.5448121" lon="35.1797378" version="2" timestamp="2025-08-19T15:09:50Z" changeset="170676275" uid="8285929" user="JohnW11"/>
+  <node id="4244310031" lat="-14.5447988" lon="35.1771405" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310033" lat="-14.5449189" lon="35.1796858" version="2" timestamp="2025-08-19T15:09:50Z" changeset="170676275" uid="8285929" user="JohnW11"/>
+  <node id="4244310034" lat="-14.5448198" lon="35.1773046" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310035" lat="-14.5448291" lon="35.1770440" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310036" lat="-14.5448572" lon="35.1775363" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310037" lat="-14.5448665" lon="35.1769329" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310038" lat="-14.5450232" lon="35.1796800" version="2" timestamp="2025-08-19T15:09:50Z" changeset="170676275" uid="8285929" user="JohnW11"/>
+  <node id="4244310039" lat="-14.5448922" lon="35.1777174" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310041" lat="-14.5449132" lon="35.1768895" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310042" lat="-14.5452153" lon="35.1796337" version="2" timestamp="2025-08-19T15:09:50Z" changeset="170676275" uid="8285929" user="JohnW11"/>
+  <node id="4244310043" lat="-14.5449763" lon="35.1780022" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310044" lat="-14.5450254" lon="35.1781591" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310045" lat="-14.5453030" lon="35.1796410" version="2" timestamp="2025-08-19T15:09:50Z" changeset="170676275" uid="8285929" user="JohnW11"/>
+  <node id="4244310046" lat="-14.5451025" lon="35.1783618" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310047" lat="-14.5452780" lon="35.1797815" version="2" timestamp="2025-08-19T15:09:50Z" changeset="170676275" uid="8285929" user="JohnW11"/>
+  <node id="4244310048" lat="-14.5451796" lon="35.1783787" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310049" lat="-14.5451924" lon="35.1784934" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310050" lat="-14.5452041" lon="35.1785597" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310051" lat="-14.5453134" lon="35.1798206" version="2" timestamp="2025-08-19T15:09:50Z" changeset="170676275" uid="8285929" user="JohnW11"/>
+  <node id="4244310053" lat="-14.5452286" lon="35.1786611" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310055" lat="-14.5452660" lon="35.1787842" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310059" lat="-14.5453034" lon="35.1788796" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310060" lat="-14.5453116" lon="35.1798185" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310063" lat="-14.5453525" lon="35.1789665" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310064" lat="-14.5453840" lon="35.1798040" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310067" lat="-14.5454062" lon="35.1790352" version="1" timestamp="2016-06-15T13:36:00Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310071" lat="-14.5454658" lon="35.1791040" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310072" lat="-14.5455008" lon="35.1791294" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310074" lat="-14.5455195" lon="35.1797968" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310077" lat="-14.5455709" lon="35.1792271" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310080" lat="-14.5456480" lon="35.1793056" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310082" lat="-14.5456597" lon="35.1797968" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310085" lat="-14.5457333" lon="35.1793973" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310091" lat="-14.5458618" lon="35.1797871" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310093" lat="-14.5458735" lon="35.1795638" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310095" lat="-14.5459295" lon="35.1786913" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310098" lat="-14.5459400" lon="35.1785211" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310099" lat="-14.5459400" lon="35.1796519" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310100" lat="-14.5459622" lon="35.1787432" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310101" lat="-14.5460078" lon="35.1797123" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310102" lat="-14.5460277" lon="35.1784680" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310103" lat="-14.5460312" lon="35.1788446" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310104" lat="-14.5460615" lon="35.1797726" version="1" timestamp="2016-06-15T13:36:01Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310106" lat="-14.5460919" lon="35.1784041" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310107" lat="-14.5461421" lon="35.1789520" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310108" lat="-14.5461526" lon="35.1783401" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310109" lat="-14.5461667" lon="35.1797787" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310110" lat="-14.5461970" lon="35.1790304" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310112" lat="-14.5462508" lon="35.1797690" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310113" lat="-14.5462625" lon="35.1782689" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310114" lat="-14.5462660" lon="35.1791499" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310116" lat="-14.5462998" lon="35.1792247" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310117" lat="-14.5463384" lon="35.1797550" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310118" lat="-14.5463477" lon="35.1782049" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310119" lat="-14.5463536" lon="35.1793454" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310120" lat="-14.5463746" lon="35.1795928" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310121" lat="-14.5463804" lon="35.1795373" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310122" lat="-14.5463898" lon="35.1796712" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310124" lat="-14.5464015" lon="35.1797449" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310125" lat="-14.5464318" lon="35.1781337" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310126" lat="-14.5464832" lon="35.1780843" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310128" lat="-14.5465311" lon="35.1799005" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310129" lat="-14.5465498" lon="35.1780444" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310130" lat="-14.5465533" lon="35.1797461" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310131" lat="-14.5465919" lon="35.1780275" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310134" lat="-14.5467496" lon="35.1797292" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310135" lat="-14.5467519" lon="35.1779551" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310136" lat="-14.5468208" lon="35.1800671" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310137" lat="-14.5468687" lon="35.1779334" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310139" lat="-14.5469341" lon="35.1797231" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310141" lat="-14.5470066" lon="35.1779081" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310142" lat="-14.5470159" lon="35.1723638" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310143" lat="-14.5470241" lon="35.1801443" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310144" lat="-14.5470346" lon="35.1723204" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310145" lat="-14.5470346" lon="35.1724423" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310146" lat="-14.5470580" lon="35.1797328" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310147" lat="-14.5470708" lon="35.1725002" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310148" lat="-14.5470802" lon="35.1722854" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310149" lat="-14.5471206" lon="35.1776192" version="2" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="4244310150" lat="-14.5471070" lon="35.1725448" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310151" lat="-14.5471070" lon="35.1797425" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310152" lat="-14.5471152" lon="35.1722468" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310153" lat="-14.5471479" lon="35.1802288" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310154" lat="-14.5471514" lon="35.1773215" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310155" lat="-14.5471678" lon="35.1726185" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310156" lat="-14.5472015" lon="35.1776042" version="2" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="4244310157" lat="-14.5471981" lon="35.1722480" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310158" lat="-14.5472285" lon="35.1772805" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310159" lat="-14.5472484" lon="35.1802855" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310160" lat="-14.5472577" lon="35.1797449" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310161" lat="-14.5472624" lon="35.1726704" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310162" lat="-14.5472671" lon="35.1722419" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310163" lat="-14.5473173" lon="35.1772419" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310164" lat="-14.5473617" lon="35.1727210" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310165" lat="-14.5473640" lon="35.1722709" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310166" lat="-14.5473921" lon="35.1773046" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310167" lat="-14.5474435" lon="35.1776003" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310168" lat="-14.5474551" lon="35.1803941" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310169" lat="-14.5474843" lon="35.1797581" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310170" lat="-14.5474902" lon="35.1722961" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310171" lat="-14.5474949" lon="35.1775146" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310172" lat="-14.5474995" lon="35.1773795" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310173" lat="-14.5475112" lon="35.1728284" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310174" lat="-14.5475474" lon="35.1804436" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310175" lat="-14.5475486" lon="35.1728514" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310176" lat="-14.5475614" lon="35.1776450" version="1" timestamp="2016-06-15T13:36:02Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310177" lat="-14.5475801" lon="35.1798619" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310178" lat="-14.5475953" lon="35.1728888" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310179" lat="-14.5476058" lon="35.1723192" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310180" lat="-14.5476257" lon="35.1804895" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310181" lat="-14.5476385" lon="35.1776981" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310182" lat="-14.5476526" lon="35.1729926" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310183" lat="-14.5476361" lon="35.1800002" version="2" timestamp="2019-04-16T16:42:42Z" changeset="69278734" uid="9535235" user="Metaxourgeio"/>
+  <node id="4244310185" lat="-14.5476712" lon="35.1801318" version="2" timestamp="2019-04-16T16:42:42Z" changeset="69278734" uid="9535235" user="Metaxourgeio"/>
+  <node id="4244310186" lat="-14.5477250" lon="35.1805414" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310187" lat="-14.5477262" lon="35.1733305" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310188" lat="-14.5477297" lon="35.1797919" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310189" lat="-14.5477589" lon="35.1734705" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310191" lat="-14.5477799" lon="35.1777101" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310192" lat="-14.5477857" lon="35.1724000" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310193" lat="-14.5477904" lon="35.1800128" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310194" lat="-14.5477951" lon="35.1737070" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310197" lat="-14.5478254" lon="35.1740510" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310199" lat="-14.5478371" lon="35.1741137" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310200" lat="-14.5478406" lon="35.1796399" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310202" lat="-14.5478476" lon="35.1742248" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310204" lat="-14.5477755" lon="35.1805383" version="3" timestamp="2019-04-16T16:42:42Z" changeset="69278734" uid="9535235" user="Metaxourgeio"/>
+  <node id="4244310205" lat="-14.5478675" lon="35.1743696" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310206" lat="-14.5478687" lon="35.1777258" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310207" lat="-14.5478541" lon="35.1808051" version="3" timestamp="2019-04-16T10:31:51Z" changeset="69265612" uid="9535235" user="Metaxourgeio"/>
+  <node id="4244310209" lat="-14.5479259" lon="35.1777475" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310210" lat="-14.5479294" lon="35.1745880" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310211" lat="-14.5479493" lon="35.1795240" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310212" lat="-14.5479761" lon="35.1748197" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310213" lat="-14.5479785" lon="35.1800212" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310214" lat="-14.5480334" lon="35.1750261" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310215" lat="-14.5480497" lon="35.1777765" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310216" lat="-14.5480988" lon="35.1800369" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310218" lat="-14.5481116" lon="35.1794009" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310219" lat="-14.5481292" lon="35.1753508" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310220" lat="-14.5481455" lon="35.1754582" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310221" lat="-14.5481595" lon="35.1778079" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310222" lat="-14.5481701" lon="35.1800417" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310223" lat="-14.5481957" lon="35.1757044" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310224" lat="-14.5482051" lon="35.1794480" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310225" lat="-14.5482122" lon="35.1793443" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310226" lat="-14.5482144" lon="35.1800502" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310227" lat="-14.5482355" lon="35.1796531" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310228" lat="-14.5482425" lon="35.1793273" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310229" lat="-14.5482670" lon="35.1800478" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310230" lat="-14.5482915" lon="35.1760785" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310231" lat="-14.5482962" lon="35.1778308" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310232" lat="-14.5483009" lon="35.1798583" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310233" lat="-14.5483348" lon="35.1792645" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310234" lat="-14.5483780" lon="35.1799814" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310235" lat="-14.5483978" lon="35.1765504" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310236" lat="-14.5484025" lon="35.1778694" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310237" lat="-14.5484095" lon="35.1791644" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310238" lat="-14.5484329" lon="35.1767398" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310239" lat="-14.5484352" lon="35.1800386" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310240" lat="-14.5484562" lon="35.1768810" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310241" lat="-14.5484668" lon="35.1800369" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310242" lat="-14.5484878" lon="35.1779624" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310243" lat="-14.5485088" lon="35.1790425" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310244" lat="-14.5485392" lon="35.1772383" version="1" timestamp="2016-06-15T13:36:03Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310245" lat="-14.5485439" lon="35.1789278" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310246" lat="-14.5485462" lon="35.1786853" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310247" lat="-14.5485474" lon="35.1780686" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310248" lat="-14.5485520" lon="35.1784910" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310249" lat="-14.5485696" lon="35.1800755" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310250" lat="-14.5485719" lon="35.1775919" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310251" lat="-14.5485719" lon="35.1782122" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310252" lat="-14.5485754" lon="35.1777415" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310253" lat="-14.5485777" lon="35.1779262" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310254" lat="-14.5486840" lon="35.1800707" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310256" lat="-14.5488032" lon="35.1800973" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244310257" lat="-14.5488920" lon="35.1801769" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244316589" lat="-14.5474645" lon="35.1786539" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244316590" lat="-14.5475170" lon="35.1780724" version="2" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4244316591" lat="-14.5476501" lon="35.1781335" version="2" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4244316592" lat="-14.5476537" lon="35.1792742" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244316593" lat="-14.5477355" lon="35.1792090" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244316594" lat="-14.5477629" lon="35.1782287" version="2" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4244316595" lat="-14.5478079" lon="35.1791125" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244316596" lat="-14.5478465" lon="35.1783299" version="2" timestamp="2016-12-06T08:43:24Z" changeset="44203105" uid="4803528" user="Eva Blue"/>
+  <node id="4244316598" lat="-14.5478803" lon="35.1789990" version="1" timestamp="2016-06-15T13:43:09Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244316599" lat="-14.5479504" lon="35.1787866" version="1" timestamp="2016-06-15T13:43:10Z" changeset="40039078" uid="2255440" user="Silencialschirwa"/>
+  <node id="4244316601" lat="-14.5480499" lon="35.1784999" version="2" timestamp="2016-12-06T08:43:24Z" changeset="44203105" uid="4803528" user="Eva Blue"/>
+  <node id="4244316603" lat="-14.5481531" lon="35.1784687" version="2" timestamp="2016-12-05T04:35:44Z" changeset="44171898" uid="4803525" user="Shaun Austin"/>
+  <node id="4244316604" lat="-14.5481625" lon="35.1782788" version="2" timestamp="2016-12-05T04:35:44Z" changeset="44171898" uid="4803525" user="Shaun Austin"/>
+  <node id="4244316605" lat="-14.5482588" lon="35.1786188" version="3" timestamp="2016-12-06T06:14:12Z" changeset="44200212" uid="4803527" user="Kate Diaz"/>
+  <node id="4310545784" lat="-14.5402256" lon="35.1772638" version="1" timestamp="2016-07-19T09:06:06Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551792" lat="-14.5403813" lon="35.1775266" version="2" timestamp="2022-02-20T09:48:51Z" changeset="117630872" uid="13031777" user="Aubren Chadeneneka Chirwa"/>
+  <node id="4310551797" lat="-14.5405008" lon="35.1775052" version="1" timestamp="2016-07-19T09:06:06Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551803" lat="-14.5406565" lon="35.1776393" version="1" timestamp="2016-07-19T09:06:06Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551808" lat="-14.5407864" lon="35.1777787" version="1" timestamp="2016-07-19T09:06:06Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551813" lat="-14.5409889" lon="35.1778914" version="1" timestamp="2016-07-19T09:06:06Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551816" lat="-14.5410979" lon="35.1780201" version="1" timestamp="2016-07-19T09:06:06Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551817" lat="-14.5411421" lon="35.1783206" version="1" timestamp="2016-07-19T09:06:06Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551819" lat="-14.5411862" lon="35.1785177" version="1" timestamp="2016-07-19T09:06:06Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551820" lat="-14.5412186" lon="35.1786961" version="1" timestamp="2016-07-19T09:06:06Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551822" lat="-14.5412446" lon="35.1788020" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551825" lat="-14.5412784" lon="35.1789737" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551826" lat="-14.5412810" lon="35.1790568" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551827" lat="-14.5413173" lon="35.1791198" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551830" lat="-14.5413588" lon="35.1792204" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551832" lat="-14.5413861" lon="35.1793103" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551839" lat="-14.5414315" lon="35.1794390" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551846" lat="-14.5414939" lon="35.1794860" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551852" lat="-14.5415562" lon="35.1795946" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551855" lat="-14.5415873" lon="35.1796509" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551856" lat="-14.5416029" lon="35.1797287" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551857" lat="-14.5416457" lon="35.1797850" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551862" lat="-14.5417262" lon="35.1798561" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551864" lat="-14.5418379" lon="35.1799098" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551865" lat="-14.5418768" lon="35.1799768" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551867" lat="-14.5419677" lon="35.1800519" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551869" lat="-14.5420936" lon="35.1801042" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551872" lat="-14.5422416" lon="35.1800989" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551874" lat="-14.5423415" lon="35.1800613" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551876" lat="-14.5425220" lon="35.1800439" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551878" lat="-14.5426206" lon="35.1799580" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551879" lat="-14.5427427" lon="35.1798990" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551881" lat="-14.5429530" lon="35.1798521" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551884" lat="-14.5432775" lon="35.1798199" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551888" lat="-14.5434501" lon="35.1798239" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551989" lat="-14.5435942" lon="35.1799044" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551990" lat="-14.5437189" lon="35.1799285" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551992" lat="-14.5439084" lon="35.1799393" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551993" lat="-14.5440797" lon="35.1799017" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310551996" lat="-14.5442641" lon="35.1798387" version="1" timestamp="2016-07-19T09:06:07Z" changeset="40851234" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583595" lat="-14.5397842" lon="35.1729159" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583596" lat="-14.5399607" lon="35.1748364" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583597" lat="-14.5404904" lon="35.1792674" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583598" lat="-14.5405112" lon="35.1727442" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583599" lat="-14.5407292" lon="35.1801149" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583600" lat="-14.5409369" lon="35.1804797" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583601" lat="-14.5414666" lon="35.1803403" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583602" lat="-14.5417574" lon="35.1801471" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583603" lat="-14.5438759" lon="35.1723580" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583604" lat="-14.5444160" lon="35.1775293" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583605" lat="-14.5446756" lon="35.1764457" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583606" lat="-14.5448210" lon="35.1721756" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583607" lat="-14.5449871" lon="35.1789240" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583608" lat="-14.5450910" lon="35.1763920" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583609" lat="-14.5455583" lon="35.1796751" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583610" lat="-14.5456725" lon="35.1721434" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583611" lat="-14.5457037" lon="35.1771860" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583612" lat="-14.5460049" lon="35.1774435" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583613" lat="-14.5463761" lon="35.1721542" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583614" lat="-14.5465033" lon="35.1722561" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583615" lat="-14.5465137" lon="35.1774757" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583616" lat="-14.5468538" lon="35.1723607" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583617" lat="-14.5469161" lon="35.1724975" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583620" lat="-14.5471498" lon="35.1727630" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583624" lat="-14.5474510" lon="35.1729561" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583625" lat="-14.5475756" lon="35.1732404" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583627" lat="-14.5476690" lon="35.1738359" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583629" lat="-14.5477521" lon="35.1744367" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583631" lat="-14.5478456" lon="35.1749356" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583637" lat="-14.5480117" lon="35.1755525" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583638" lat="-14.5480507" lon="35.1775508" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583640" lat="-14.5481935" lon="35.1764376" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583642" lat="-14.5482921" lon="35.1769794" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310583645" lat="-14.5484115" lon="35.1777251" version="2" timestamp="2016-07-19T09:27:35Z" changeset="40851745" uid="2255440" user="Silencialschirwa"/>
+  <node id="4310629612" lat="-14.5403440" lon="35.1779624" version="2" timestamp="2022-02-20T09:48:51Z" changeset="117630872" uid="13031777" user="Aubren Chadeneneka Chirwa"/>
+  <node id="4531043956" lat="-14.5464190" lon="35.1789569" version="1" timestamp="2016-12-01T01:56:29Z" changeset="44074049" uid="4803525" user="Shaun Austin"/>
+  <node id="4531149806" lat="-14.5472081" lon="35.1784270" version="1" timestamp="2016-12-01T04:06:56Z" changeset="44075475" uid="4803512" user="kevin Prince"/>
+  <node id="4533126013" lat="-14.5469437" lon="35.1781341" version="1" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4533126014" lat="-14.5471515" lon="35.1780670" version="1" timestamp="2016-12-02T03:29:54Z" changeset="44103349" uid="4803528" user="Eva Blue"/>
+  <node id="4533347196" lat="-14.5481500" lon="35.1782528" version="1" timestamp="2016-12-02T06:32:06Z" changeset="44105787" uid="4803525" user="Shaun Austin"/>
+  <node id="4539209790" lat="-14.5466123" lon="35.1782507" version="1" timestamp="2016-12-05T08:37:17Z" changeset="44176504" uid="4803512" user="kevin Prince"/>
+  <node id="4540603001" lat="-14.5450609" lon="35.1782437" version="1" timestamp="2016-12-06T04:25:57Z" changeset="44198710" uid="4803528" user="Eva Blue"/>
+  <node id="4540620995" lat="-14.5466962" lon="35.1788748" version="1" timestamp="2016-12-06T04:54:55Z" changeset="44199094" uid="4803484" user="Stella Lee"/>
+  <node id="4540620996" lat="-14.5467266" lon="35.1790747" version="1" timestamp="2016-12-06T04:54:55Z" changeset="44199094" uid="4803484" user="Stella Lee"/>
+  <node id="4540664730" lat="-14.5482611" lon="35.1786506" version="1" timestamp="2016-12-06T06:14:12Z" changeset="44200212" uid="4803527" user="Kate Diaz"/>
+  <node id="4540850893" lat="-14.5479560" lon="35.1787592" version="1" timestamp="2016-12-06T08:43:24Z" changeset="44203105" uid="4803528" user="Eva Blue"/>
+  <node id="4540850894" lat="-14.5478496" lon="35.1785482" version="1" timestamp="2016-12-06T08:43:24Z" changeset="44203105" uid="4803528" user="Eva Blue"/>
+  <node id="9521259513" lat="-14.5403361" lon="35.1774645" version="1" timestamp="2022-02-20T09:48:51Z" changeset="117630872" uid="13031777" user="Aubren Chadeneneka Chirwa"/>
+  <node id="13081874167" lat="-14.5468791" lon="35.1776041" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874168" lat="-14.5471478" lon="35.1775303" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874169" lat="-14.5471641" lon="35.1775937" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874170" lat="-14.5468954" lon="35.1776674" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874171" lat="-14.5471018" lon="35.1779027" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874172" lat="-14.5470488" lon="35.1779154" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874173" lat="-14.5470895" lon="35.1778477" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874174" lat="-14.5470365" lon="35.1778603" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874175" lat="-14.5467980" lon="35.1776677" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874176" lat="-14.5468152" lon="35.1777443" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874177" lat="-14.5472887" lon="35.1777645" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874178" lat="-14.5473354" lon="35.1777498" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874179" lat="-14.5473237" lon="35.1777104" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <node id="13081874180" lat="-14.5472770" lon="35.1777251" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11"/>
+  <way id="25165203" version="11" timestamp="2024-09-02T20:30:41Z" changeset="156115929" uid="21883015" user="uneaten puffed">
+    <nd ref="274316204"/>
+    <nd ref="4244310183"/>
+    <nd ref="4244310185"/>
+    <nd ref="4244310204"/>
+    <nd ref="4244310207"/>
+    <tag k="highway" v="service"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lanes:backward" v="1"/>
+    <tag k="lanes:forward" v="1"/>
+    <tag k="motorroad" v="no"/>
+  </way>
+  <way id="425103305" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298288"/>
+    <nd ref="4244298390"/>
+    <nd ref="4244298281"/>
+    <nd ref="4244298279"/>
+    <nd ref="4244298288"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103306" version="4" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298270"/>
+    <nd ref="4244298283"/>
+    <nd ref="4244298277"/>
+    <nd ref="4244298265"/>
+    <nd ref="4244298270"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103307" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298244"/>
+    <nd ref="4244298247"/>
+    <nd ref="4244298266"/>
+    <nd ref="4244298264"/>
+    <nd ref="4244298244"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103309" version="3" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11">
+    <nd ref="4244298210"/>
+    <nd ref="4244298214"/>
+    <nd ref="13081874174"/>
+    <nd ref="13081874172"/>
+    <nd ref="13081874171"/>
+    <nd ref="13081874173"/>
+    <nd ref="4244298231"/>
+    <nd ref="4244298226"/>
+    <nd ref="13081874176"/>
+    <nd ref="13081874175"/>
+    <nd ref="4244298210"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103310" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298207"/>
+    <nd ref="4244298202"/>
+    <nd ref="4244297984"/>
+    <nd ref="4244298189"/>
+    <nd ref="4244298207"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103311" version="4" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298287"/>
+    <nd ref="4244298395"/>
+    <nd ref="4244298284"/>
+    <nd ref="4244298278"/>
+    <nd ref="4244298287"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103312" version="4" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298215"/>
+    <nd ref="4244298217"/>
+    <nd ref="4244298229"/>
+    <nd ref="4244298225"/>
+    <nd ref="4244298215"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103313" version="4" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298285"/>
+    <nd ref="4244298393"/>
+    <nd ref="4244298286"/>
+    <nd ref="4244298274"/>
+    <nd ref="4244298285"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103314" version="5" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298209"/>
+    <nd ref="4244298203"/>
+    <nd ref="4244298192"/>
+    <nd ref="4244298200"/>
+    <nd ref="4244298209"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103315" version="4" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298197"/>
+    <nd ref="4244298205"/>
+    <nd ref="4244298199"/>
+    <nd ref="4244297988"/>
+    <nd ref="4244298197"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103317" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298211"/>
+    <nd ref="4244298216"/>
+    <nd ref="4244298228"/>
+    <nd ref="4244298223"/>
+    <nd ref="4244298211"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103318" version="3" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298237"/>
+    <nd ref="4244307477"/>
+    <nd ref="4244298222"/>
+    <nd ref="4244298220"/>
+    <nd ref="4244298235"/>
+    <nd ref="4244298237"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103319" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298263"/>
+    <nd ref="4244298256"/>
+    <nd ref="4244298241"/>
+    <nd ref="4244298245"/>
+    <nd ref="4244298263"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103320" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298394"/>
+    <nd ref="4244298398"/>
+    <nd ref="4244298396"/>
+    <nd ref="4244298389"/>
+    <nd ref="4244298394"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103321" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298392"/>
+    <nd ref="4244298397"/>
+    <nd ref="4244298391"/>
+    <nd ref="4244298282"/>
+    <nd ref="4244298392"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103322" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298219"/>
+    <nd ref="4244298221"/>
+    <nd ref="4244298218"/>
+    <nd ref="4244298208"/>
+    <nd ref="4244298219"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103324" version="4" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298272"/>
+    <nd ref="4244298275"/>
+    <nd ref="4244298269"/>
+    <nd ref="4244298262"/>
+    <nd ref="4244298272"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103325" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298261"/>
+    <nd ref="4244298280"/>
+    <nd ref="4244298276"/>
+    <nd ref="4244298258"/>
+    <nd ref="4244298261"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103326" version="3" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244297981"/>
+    <nd ref="4244298190"/>
+    <nd ref="4244307458"/>
+    <nd ref="4244297985"/>
+    <nd ref="4244297978"/>
+    <nd ref="4244297981"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103327" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298254"/>
+    <nd ref="4244298251"/>
+    <nd ref="4244298238"/>
+    <nd ref="4244298240"/>
+    <nd ref="4244298254"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103328" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244298224"/>
+    <nd ref="4244298227"/>
+    <nd ref="4244298206"/>
+    <nd ref="4244298204"/>
+    <nd ref="4244298213"/>
+    <nd ref="4244298212"/>
+    <nd ref="4244298224"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103329" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244297976"/>
+    <nd ref="4244297980"/>
+    <nd ref="4244297982"/>
+    <nd ref="4244298193"/>
+    <nd ref="4244297983"/>
+    <nd ref="4244297979"/>
+    <nd ref="4244297977"/>
+    <nd ref="4244297975"/>
+    <nd ref="4244297976"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103330" version="1" timestamp="2016-06-15T13:20:05Z" changeset="40038548" uid="2255440" user="Silencialschirwa">
+    <nd ref="4244298249"/>
+    <nd ref="4244298239"/>
+    <nd ref="4244298236"/>
+    <nd ref="4244298233"/>
+    <nd ref="4244298230"/>
+    <nd ref="4244298234"/>
+    <nd ref="4244298232"/>
+    <nd ref="4244298242"/>
+    <nd ref="4244298243"/>
+    <nd ref="4244298248"/>
+    <nd ref="4244298250"/>
+    <nd ref="4244298246"/>
+    <nd ref="4244298249"/>
+    <tag k="building" v="church"/>
+    <tag k="name" v="St Peters"/>
+  </way>
+  <way id="425103338" version="1" timestamp="2016-06-15T13:20:06Z" changeset="40038548" uid="2255440" user="Silencialschirwa">
+    <nd ref="4244298400"/>
+    <nd ref="4244298404"/>
+    <nd ref="4244298401"/>
+    <nd ref="4244298399"/>
+    <nd ref="4244298400"/>
+    <tag k="building" v="house"/>
+  </way>
+  <way id="425103634" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244300256"/>
+    <nd ref="4244300260"/>
+    <nd ref="4244300258"/>
+    <nd ref="4244300251"/>
+    <nd ref="4244300256"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425103635" version="2" timestamp="2023-05-15T12:55:10Z" changeset="136125499" uid="71862" user="ALu68">
+    <nd ref="4244300257"/>
+    <nd ref="4244300259"/>
+    <nd ref="4244300254"/>
+    <nd ref="4244300252"/>
+    <nd ref="4244300255"/>
+    <nd ref="4244300253"/>
+    <nd ref="4244300257"/>
+    <tag k="building" v="school"/>
+  </way>
+  <way id="425104755" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa">
+    <nd ref="4244310095"/>
+    <nd ref="4244310100"/>
+    <nd ref="4244310103"/>
+    <nd ref="4244310107"/>
+    <nd ref="4244310110"/>
+    <nd ref="4244310114"/>
+    <nd ref="4244310116"/>
+    <nd ref="4244310119"/>
+    <nd ref="4244310121"/>
+    <nd ref="4244310120"/>
+    <nd ref="4244310122"/>
+    <nd ref="4244310124"/>
+    <tag k="highway" v="path"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="ground"/>
+  </way>
+  <way id="425104756" version="2" timestamp="2016-11-13T21:09:16Z" changeset="43615777" uid="13832" user="Peter14">
+    <nd ref="4244310117"/>
+    <nd ref="4244310128"/>
+    <nd ref="4244310136"/>
+    <nd ref="4244310143"/>
+    <nd ref="4244310153"/>
+    <nd ref="4244310159"/>
+    <nd ref="4244310168"/>
+    <nd ref="4244310174"/>
+    <nd ref="4244310180"/>
+    <nd ref="4244310186"/>
+    <nd ref="4244310204"/>
+    <tag k="highway" v="path"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="ground"/>
+  </way>
+  <way id="425104758" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa">
+    <nd ref="4244310185"/>
+    <nd ref="4244310193"/>
+    <nd ref="4244310213"/>
+    <nd ref="4244310216"/>
+    <nd ref="4244310222"/>
+    <nd ref="4244310226"/>
+    <nd ref="4244310229"/>
+    <nd ref="4244310239"/>
+    <nd ref="4244310241"/>
+    <nd ref="4244310249"/>
+    <nd ref="4244310254"/>
+    <nd ref="4244310256"/>
+    <nd ref="4244310257"/>
+    <tag k="highway" v="path"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="ground"/>
+  </way>
+  <way id="425104759" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa">
+    <nd ref="4244310098"/>
+    <nd ref="4244310102"/>
+    <nd ref="4244310106"/>
+    <nd ref="4244310108"/>
+    <nd ref="4244310113"/>
+    <nd ref="4244310118"/>
+    <nd ref="4244310125"/>
+    <nd ref="4244310126"/>
+    <nd ref="4244310129"/>
+    <nd ref="4244310131"/>
+    <nd ref="4244310135"/>
+    <nd ref="4244310137"/>
+    <nd ref="4244310141"/>
+    <tag k="highway" v="path"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="ground"/>
+  </way>
+  <way id="425104760" version="1" timestamp="2016-06-15T13:36:04Z" changeset="40038911" uid="2255440" user="Silencialschirwa">
+    <nd ref="4244310251"/>
+    <nd ref="4244310247"/>
+    <nd ref="4244310242"/>
+    <nd ref="4244310236"/>
+    <nd ref="4244310231"/>
+    <nd ref="4244310221"/>
+    <nd ref="4244310215"/>
+    <nd ref="4244310209"/>
+    <nd ref="4244310206"/>
+    <nd ref="4244310191"/>
+    <nd ref="4244310181"/>
+    <nd ref="4244310176"/>
+    <nd ref="4244310167"/>
+    <nd ref="4244310156"/>
+    <nd ref="4244310149"/>
+    <tag k="highway" v="path"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="ground"/>
+  </way>
+  <way id="425104764" version="2" timestamp="2016-12-06T04:25:57Z" changeset="44198710" uid="4803528" user="Eva Blue">
+    <nd ref="4244310104"/>
+    <nd ref="4244310101"/>
+    <nd ref="4244310099"/>
+    <nd ref="4244310093"/>
+    <nd ref="4244310085"/>
+    <nd ref="4244310080"/>
+    <nd ref="4244310077"/>
+    <nd ref="4244310072"/>
+    <nd ref="4244310071"/>
+    <nd ref="4244310067"/>
+    <nd ref="4244310063"/>
+    <nd ref="4244310059"/>
+    <nd ref="4244310055"/>
+    <nd ref="4244310053"/>
+    <nd ref="4244310050"/>
+    <nd ref="4244310049"/>
+    <nd ref="4244310048"/>
+    <nd ref="4244310046"/>
+    <nd ref="4540603001"/>
+    <nd ref="4244310044"/>
+    <nd ref="4244310043"/>
+    <nd ref="4244310039"/>
+    <nd ref="4244310036"/>
+    <nd ref="4244310034"/>
+    <nd ref="4244310031"/>
+    <nd ref="4244310035"/>
+    <nd ref="4244310037"/>
+    <nd ref="4244310041"/>
+    <tag k="highway" v="path"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="ground"/>
+  </way>
+  <way id="425104768" version="1" timestamp="2016-06-15T13:36:05Z" changeset="40038911" uid="2255440" user="Silencialschirwa">
+    <nd ref="4244310239"/>
+    <nd ref="4244310234"/>
+    <nd ref="4244310232"/>
+    <nd ref="4244310227"/>
+    <nd ref="4244310224"/>
+    <nd ref="4244310225"/>
+    <tag k="highway" v="path"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="ground"/>
+  </way>
+  <way id="425104770" version="1" timestamp="2016-06-15T13:36:06Z" changeset="40038911" uid="2255440" user="Silencialschirwa">
+    <nd ref="4244310167"/>
+    <nd ref="4244310171"/>
+    <nd ref="4244310172"/>
+    <nd ref="4244310166"/>
+    <nd ref="4244310163"/>
+    <nd ref="4244310158"/>
+    <nd ref="4244310154"/>
+    <tag k="highway" v="path"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="ground"/>
+  </way>
+  <way id="425104773" version="3" timestamp="2022-02-20T09:48:51Z" changeset="117630872" uid="13031777" user="Aubren Chadeneneka Chirwa">
+    <nd ref="4310545784"/>
+    <nd ref="9521259513"/>
+    <nd ref="4310551792"/>
+    <nd ref="4310551797"/>
+    <nd ref="4310551803"/>
+    <nd ref="4310551808"/>
+    <nd ref="4310551813"/>
+    <nd ref="4310551816"/>
+    <nd ref="4310551817"/>
+    <nd ref="4310551819"/>
+    <nd ref="4310551820"/>
+    <nd ref="4310551822"/>
+    <nd ref="4310551825"/>
+    <nd ref="4310551826"/>
+    <nd ref="4310551827"/>
+    <nd ref="4310551830"/>
+    <nd ref="4310551832"/>
+    <nd ref="4310551839"/>
+    <nd ref="4310551846"/>
+    <nd ref="4310551852"/>
+    <nd ref="4310551855"/>
+    <nd ref="4310551856"/>
+    <nd ref="4310551857"/>
+    <nd ref="4310551862"/>
+    <nd ref="4310551864"/>
+    <nd ref="4310551865"/>
+    <nd ref="4310551867"/>
+    <nd ref="4310551869"/>
+    <nd ref="4310551872"/>
+    <nd ref="4310551874"/>
+    <nd ref="4310551876"/>
+    <nd ref="4310551878"/>
+    <nd ref="4310551879"/>
+    <nd ref="4310551881"/>
+    <nd ref="4310551884"/>
+    <nd ref="4310551888"/>
+    <nd ref="4310551989"/>
+    <nd ref="4310551990"/>
+    <nd ref="4310551992"/>
+    <nd ref="4310551993"/>
+    <nd ref="4310551996"/>
+    <nd ref="4244310016"/>
+    <nd ref="4244310018"/>
+    <nd ref="4244310019"/>
+    <nd ref="4244310022"/>
+    <nd ref="4244310023"/>
+    <nd ref="4244310024"/>
+    <nd ref="4244310027"/>
+    <nd ref="4244310028"/>
+    <nd ref="4244310033"/>
+    <nd ref="4244310038"/>
+    <nd ref="4244310042"/>
+    <nd ref="4244310045"/>
+    <nd ref="4244310047"/>
+    <nd ref="4244310051"/>
+    <nd ref="4244310060"/>
+    <nd ref="4244310064"/>
+    <nd ref="4244310074"/>
+    <nd ref="4244310082"/>
+    <nd ref="4244310091"/>
+    <nd ref="4244310104"/>
+    <nd ref="4244310109"/>
+    <nd ref="4244310112"/>
+    <nd ref="4244310117"/>
+    <nd ref="4244310124"/>
+    <nd ref="4244310130"/>
+    <nd ref="4244310134"/>
+    <nd ref="4244310139"/>
+    <nd ref="4244310146"/>
+    <nd ref="4244310151"/>
+    <nd ref="4244310160"/>
+    <nd ref="4244310169"/>
+    <nd ref="4244310177"/>
+    <nd ref="4244310183"/>
+    <nd ref="4244310188"/>
+    <nd ref="4244310200"/>
+    <nd ref="4244310211"/>
+    <nd ref="4244310218"/>
+    <nd ref="4244310225"/>
+    <nd ref="4244310228"/>
+    <nd ref="4244310233"/>
+    <nd ref="4244310237"/>
+    <nd ref="4244310243"/>
+    <nd ref="4244310245"/>
+    <nd ref="4244310246"/>
+    <nd ref="4244310248"/>
+    <nd ref="4244310251"/>
+    <nd ref="4244310253"/>
+    <nd ref="4244310252"/>
+    <nd ref="4244310250"/>
+    <nd ref="4244310244"/>
+    <nd ref="4244310240"/>
+    <nd ref="4244310238"/>
+    <nd ref="4244310235"/>
+    <nd ref="4244310230"/>
+    <nd ref="4244310223"/>
+    <nd ref="4244310220"/>
+    <nd ref="4244310219"/>
+    <nd ref="4244310214"/>
+    <nd ref="4244310212"/>
+    <nd ref="4244310210"/>
+    <nd ref="4244310205"/>
+    <nd ref="4244310202"/>
+    <nd ref="4244310199"/>
+    <nd ref="4244310197"/>
+    <nd ref="4244310194"/>
+    <nd ref="4244310189"/>
+    <nd ref="4244310187"/>
+    <nd ref="4244310182"/>
+    <nd ref="4244310178"/>
+    <nd ref="4244310175"/>
+    <nd ref="4244310173"/>
+    <nd ref="4244310164"/>
+    <nd ref="4244310161"/>
+    <nd ref="4244310155"/>
+    <nd ref="4244310150"/>
+    <nd ref="4244310147"/>
+    <nd ref="4244310145"/>
+    <nd ref="4244310142"/>
+    <nd ref="4244310144"/>
+    <nd ref="4244310148"/>
+    <nd ref="4244310152"/>
+    <nd ref="4244310157"/>
+    <nd ref="4244310162"/>
+    <nd ref="4244310165"/>
+    <nd ref="4244310170"/>
+    <nd ref="4244310179"/>
+    <nd ref="4244310192"/>
+    <tag k="highway" v="path"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="ground"/>
+  </way>
+  <way id="425105915" version="4" timestamp="2016-12-06T06:14:12Z" changeset="44200212" uid="4803527" user="Kate Diaz">
+    <nd ref="4244316605"/>
+    <nd ref="4540664730"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105916" version="4" timestamp="2016-12-02T06:32:07Z" changeset="44105787" uid="4803525" user="Shaun Austin">
+    <nd ref="4244316604"/>
+    <nd ref="4533347196"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105917" version="4" timestamp="2016-12-01T01:56:29Z" changeset="44074049" uid="4803525" user="Shaun Austin">
+    <nd ref="4244307459"/>
+    <nd ref="4531043956"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105918" version="3" timestamp="2016-10-26T15:54:56Z" changeset="43195709" uid="186592" user="Johnwhelan">
+    <nd ref="4244316603"/>
+    <nd ref="4244316601"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105919" version="3" timestamp="2016-10-26T15:55:19Z" changeset="43195709" uid="186592" user="Johnwhelan">
+    <nd ref="4244307483"/>
+    <nd ref="4244307485"/>
+    <nd ref="4244307488"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105920" version="4" timestamp="2016-12-05T08:37:18Z" changeset="44176504" uid="4803512" user="kevin Prince">
+    <nd ref="4244307466"/>
+    <nd ref="4244307462"/>
+    <nd ref="4539209790"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105921" version="4" timestamp="2016-12-02T03:29:55Z" changeset="44103349" uid="4803528" user="Eva Blue">
+    <nd ref="4244307461"/>
+    <nd ref="4244307463"/>
+    <nd ref="4244307466"/>
+    <nd ref="4244307469"/>
+    <nd ref="4533126013"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105922" version="4" timestamp="2016-12-06T04:54:55Z" changeset="44199094" uid="4803484" user="Stella Lee">
+    <nd ref="4244307480"/>
+    <nd ref="4244307473"/>
+    <nd ref="4244307472"/>
+    <nd ref="4244307470"/>
+    <nd ref="4244307467"/>
+    <nd ref="4540620996"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105923" version="4" timestamp="2016-12-06T08:43:24Z" changeset="44203105" uid="4803528" user="Eva Blue">
+    <nd ref="4244316592"/>
+    <nd ref="4244316593"/>
+    <nd ref="4244316595"/>
+    <nd ref="4244316598"/>
+    <nd ref="4244316599"/>
+    <nd ref="4540850893"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105924" version="4" timestamp="2016-12-06T08:43:24Z" changeset="44203105" uid="4803528" user="Eva Blue">
+    <nd ref="4540850894"/>
+    <nd ref="4244316589"/>
+    <nd ref="4244307488"/>
+    <nd ref="4244307487"/>
+    <nd ref="4244307484"/>
+    <nd ref="4244307481"/>
+    <nd ref="4244307478"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105925" version="4" timestamp="2016-12-02T03:29:55Z" changeset="44103349" uid="4803528" user="Eva Blue">
+    <nd ref="4244316596"/>
+    <nd ref="4244316594"/>
+    <nd ref="4244316591"/>
+    <nd ref="4244316590"/>
+    <nd ref="4244307486"/>
+    <nd ref="4244307476"/>
+    <nd ref="4533126014"/>
+    <nd ref="4533126013"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="425105926" version="5" timestamp="2016-12-06T04:54:55Z" changeset="44199094" uid="4803484" user="Stella Lee">
+    <nd ref="4540620995"/>
+    <nd ref="4244307468"/>
+    <nd ref="4244307475"/>
+    <nd ref="4244307478"/>
+    <nd ref="4244307479"/>
+    <nd ref="4244307483"/>
+    <nd ref="4244307482"/>
+    <nd ref="4531149806"/>
+    <tag k="highway" v="path"/>
+  </way>
+  <way id="431836712" version="2" timestamp="2022-02-20T09:48:51Z" changeset="117630872" uid="13031777" user="Aubren Chadeneneka Chirwa">
+    <nd ref="4310583645"/>
+    <nd ref="4310583642"/>
+    <nd ref="4310583640"/>
+    <nd ref="4310583637"/>
+    <nd ref="4310583631"/>
+    <nd ref="4310583629"/>
+    <nd ref="4310583627"/>
+    <nd ref="4310583625"/>
+    <nd ref="4310583624"/>
+    <nd ref="4310583620"/>
+    <nd ref="4310583617"/>
+    <nd ref="4310583616"/>
+    <nd ref="4310583614"/>
+    <nd ref="4310583613"/>
+    <nd ref="4310583610"/>
+    <nd ref="4310583606"/>
+    <nd ref="4310583603"/>
+    <nd ref="4310583598"/>
+    <nd ref="4310583595"/>
+    <nd ref="4310583596"/>
+    <nd ref="4310629612"/>
+    <nd ref="4310583597"/>
+    <nd ref="4310583599"/>
+    <nd ref="4310583600"/>
+    <nd ref="4310583601"/>
+    <nd ref="4310583602"/>
+    <nd ref="4310583609"/>
+    <nd ref="4310583607"/>
+    <nd ref="4310583604"/>
+    <nd ref="4310583605"/>
+    <nd ref="4310583608"/>
+    <nd ref="4310583611"/>
+    <nd ref="4310583612"/>
+    <nd ref="4310583615"/>
+    <nd ref="4310583638"/>
+    <nd ref="4310583645"/>
+    <tag k="landuse" v="village_green"/>
+    <tag k="name" v="DMI Forest"/>
+  </way>
+  <way id="1423315895" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11">
+    <nd ref="13081874170"/>
+    <nd ref="13081874169"/>
+    <nd ref="13081874168"/>
+    <nd ref="13081874167"/>
+    <nd ref="13081874170"/>
+    <tag k="building" v="yes"/>
+  </way>
+  <way id="1423315896" version="1" timestamp="2025-08-19T13:40:54Z" changeset="170671515" uid="8285929" user="JohnW11">
+    <nd ref="13081874180"/>
+    <nd ref="13081874177"/>
+    <nd ref="13081874178"/>
+    <nd ref="13081874179"/>
+    <nd ref="13081874180"/>
+    <tag k="building" v="yes"/>
+  </way>
+
+</osm>
